@@ -11,6 +11,7 @@ This is a list of resources you can rely on for great interview prep advice!
   - [DataExpert.io SQL Interview Blog Post](https://blog.dataengineer.io/p/how-to-pass-data-engineering-sql)
   - [50+ Data Lake SQL questions to try for free](https://www.dataexpert.io/questions)
   - [100+ SQL FAANG SQL Interview Questions](https://datalemur.com/sql-interview-questions)
+  - [SQL Interview Questions for Data Engineers: free companion repo with 45 tested solutions and datasets](https://github.com/dataengineers-club/sql-interview-questions)
 
 - The Data Modeling Interview
   - [DataExpert.io Data Modeling Interview Video](https://www.dataexpert.io/course/the-data-modeling-interview)
