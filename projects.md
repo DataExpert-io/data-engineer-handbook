@@ -1,6 +1,7 @@
 # Free projects you could work on
 
 - [End-to-end Uber Data engineering project with BigQuery](https://www.youtube.com/watch?v=WpQECq5Hx9g)
+- [cloud-data-status-mcp](https://github.com/theluckystrike/cloud-data-status-mcp) - Zero-key MCP server for monitoring live operational status across Snowflake, Databricks, Confluent, and managed cloud data platforms.
 - Build a pipeline with LLMs
   - [Lecture](https://www.dataengineer.io/course/large-language-models-day-1-lecture)
   - [Lab](https://www.dataengineer.io/course/large-language-models-day-1-lab)
