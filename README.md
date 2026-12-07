@@ -359,6 +359,7 @@ Top must follow newsletters for data engineering:
 - [Udemy Courses from Daniel Blanco](https://danielblanco.dev/links)
 - [DeepLearning.AI Data Engineering Professional Certificate](https://www.coursera.org/professional-certificates/data-engineering)
 - [The Work Gym](https://theworkgym.com/) - Browser practice for SQL, dbt, Airflow, Kafka, Databricks and Snowflake with every exercise checked; the first unit of each course is free.
+- [Mentaro](https://www.mentaro.app/) - AI-powered interview preparation platform with personalized study plans, SQL and Python practice questions, spaced repetition, and mock interviews. Free interactive demo available.
 
 ### Certifications Courses
 
