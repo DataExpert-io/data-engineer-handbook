@@ -11,3 +11,4 @@
 - [r/databricks](https://www.reddit.com/r/databricks/)
 - [Data Talks Club Slack](https://datatalks.club/slack)
 - [Data Engineering Wiki](https://dataengineering.wiki/)
+- [DataHub 数据社区](https://datahub.ac.cn/data-navigation/) - Beijing-based data & AI practitioner community (founded 2018) with a curated directory of data platforms, open datasets and data tools across 12 categories. Not affiliated with the US company DataHub (Acryl Data).
