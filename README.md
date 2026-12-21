@@ -3,6 +3,8 @@
 
 This repo has all the resources you need to become an amazing data engineer!
 
+### Join the Master Databricks Christmas Challenge [here](https://learn.dataexpert.io/program/mastering-databricks-the-christmas-challenge-5125) and signup for Databricks Free Edition [here](https://signup.databricks.com/?provider=DB_FREE_TIERutm_source=github&utm_medium=video&utm_campaign=DataExpert)
+
 ### Join the free Databricks AI boot camp on August 3rd [here](https://learn.dataexpert.io/program/the-one-week-beginners-databricks-boot-camp-7129) and signup for Databricks Free Edition [here](https://signup.databricks.com/?provider=DB_FREE_TIERutm_source=github&utm_medium=video&utm_campaign=DataExpert)
 
 ## Getting started
