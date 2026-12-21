@@ -361,6 +361,7 @@ Top must follow newsletters for data engineering:
 - [Udemy Courses from Daniel Blanco](https://danielblanco.dev/links)
 - [DeepLearning.AI Data Engineering Professional Certificate](https://www.coursera.org/professional-certificates/data-engineering)
 - [The Work Gym](https://theworkgym.com/) - Browser practice for SQL, dbt, Airflow, Kafka, Databricks and Snowflake with every exercise checked; the first unit of each course is free.
+- [Build a data warehouse](https://stacktakt.com/learn/) - Free browser course using SQL to fix a doubled invoice, model orders, recover a failed load and reconcile a dashboard.
 
 ### Certifications Courses
 
