@@ -111,6 +111,7 @@ Top must-join communities for ML:
   - [Meltano](https://meltano.com/)
   - [Estuary](https://estuary.dev/)
   - [Arpe.io](https://arpe.io/)
+  - [Filament](https://github.com/galaxy-io/filament)
 - Semantic Layers
   - [Cube](https://cube.dev)
   - [dbt Semantic Layer](https://www.getdbt.com/product/semantic-layer) 
