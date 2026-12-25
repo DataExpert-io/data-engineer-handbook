@@ -19,3 +19,4 @@ This is a list of resources you can rely on for great interview prep advice!
 - The Data Architecture Interview
   - [DataExpert.io Data Architecture Interview Video](https://dataexpert.io/course/the-data-architecture-interview)
   - [DataExpert.io Data Architecture Interview Blog Post](https://blog.dataengineer.io/p/how-to-pass-the-data-architecture)
+  - [System Design Interview Questions for Data Engineers: free companion repo with diagram sources, estimation helper and tested SQL designs](https://github.com/dataengineers-club/system-design-interview-questions)
