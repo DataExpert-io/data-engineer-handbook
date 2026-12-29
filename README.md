@@ -102,6 +102,7 @@ Top must-join communities for ML:
   - [Evidence](https://evidence.dev)
   - [Redash](https://redash.io/)
   - [Lightdash](https://lightdash.com/)
+  - [MijaScope](https://mijascope.pages.dev/)
 - Data Integration
   - [Cube](https://cube.dev)
   - [Fivetran](https://www.fivetran.com)
