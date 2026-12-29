@@ -12,7 +12,7 @@ WITH starter AS (
      bits AS (
          SELECT user_id,
                 SUM(CASE
-                        WHEN is_active THEN POW(2, 32 - days_since)
+                        WHEN is_active THEN POW(2, 31 - days_since)
                         ELSE 0 END)::bigint::bit(32) AS datelist_int,
                 DATE('2023-03-31') as date
          FROM starter
